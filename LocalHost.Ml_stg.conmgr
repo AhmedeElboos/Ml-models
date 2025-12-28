@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="LocalHost.Ml_stg"
+  DTS:DTSID="{8AF95407-2DB1-4A22-AC6A-0F2B8925311B}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=.;Initial Catalog=Ml_stg;Provider=SQLOLEDB.1;Integrated Security=SSPI;Application Name=SSIS-Ml models-{8AF95407-2DB1-4A22-AC6A-0F2B8925311B}LocalHost.Ml_stg;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
